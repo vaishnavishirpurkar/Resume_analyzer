@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background-color: #f3f4f6;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
